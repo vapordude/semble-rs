@@ -1,0 +1,19 @@
+[workspace]
+members = [
+    "crates/parser-ast",
+    "crates/core-index",
+    "crates/cli-mcp",
+]
+resolver = "2"
+
+[workspace.dependencies]
+tree-sitter = "0.20"
+tree-sitter-rust = "0.20"
+rayon = "1.8"
+ndarray = "0.15"
+memmap2 = "0.9"
+safetensors = "0.4"
+tokio = { version = "1.36", features = ["full"] }
+criterion = "0.5"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

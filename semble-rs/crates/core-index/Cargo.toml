@@ -1,0 +1,23 @@
+[package]
+name = "core-index"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+parser-ast = { path = "../parser-ast" }
+rayon.workspace = true
+ndarray.workspace = true
+memmap2.workspace = true
+safetensors.workspace = true
+serde.workspace = true
+
+[dev-dependencies]
+criterion.workspace = true
+
+[features]
+default = []
+portable_simd = []
+
+[[bench]]
+name = "indexing_bench"
+harness = false

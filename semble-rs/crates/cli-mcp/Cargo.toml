@@ -1,0 +1,11 @@
+[package]
+name = "cli-mcp"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+core-index = { path = "../core-index" }
+parser-ast = { path = "../parser-ast" }
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
