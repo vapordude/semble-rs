@@ -1,0 +1,11 @@
+[package]
+name = "core-index"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+parser-ast = { path = "../parser-ast" }
+rayon = "1.8"
+ndarray = "0.15"
+memmap2 = "0.9"
+safetensors = "0.4"

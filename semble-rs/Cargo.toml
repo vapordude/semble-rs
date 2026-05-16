@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "parser-ast",
+    "core-index",
+    "cli-mcp",
+]
+resolver = "2"
